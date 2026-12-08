@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-07T18:23:51.133Z",
+  "lastFetched": "2026-12-08T17:37:40.105Z",
   "status": "ok",
   "sources": [
     {
@@ -35,6 +35,126 @@
   ],
   "items": [
     {
+      "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "category": "Research",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
+    },
+    {
+      "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "category": "Research",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
+    },
+    {
+      "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "company": "NVIDIA",
+      "source": "NVIDIA News",
+      "category": "Enterprise AI",
+      "publishedAt": "Tue, 08 Dec 2026 16:12:03 GMT",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from fiel",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
+    },
+    {
+      "headline": "Nano Banana 3 brings precise creative control to your images",
+      "company": "DeepMind",
+      "source": "Google DeepMind Blog",
+      "category": "Research",
+      "publishedAt": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "summary": "See the original article for details.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
+    },
+    {
+      "headline": "AI safety can&#8217;t wait&#8212;We need bold action now to protect the public",
+      "company": "Microsoft",
+      "source": "Microsoft Blog",
+      "category": "Enterprise AI",
+      "publishedAt": "Tue, 08 Dec 2026 12:00:02 +0000",
+      "summary": "<p>AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to ke",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "fetchedAt": "2026-12-08T17:37:39.692Z"
+    },
+    {
+      "headline": "Millennium expands access to OpenAI models and expertise",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "fetchedAt": "2026-12-08T17:37:39.675Z"
+    },
+    {
+      "headline": "Post-quantum SSH on the Hub",
+      "company": "Hugging Face",
+      "source": "Hugging Face Blog",
+      "category": "Research",
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "summary": "See the original article for details.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "fetchedAt": "2026-12-08T17:37:39.754Z"
+    },
+    {
+      "headline": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "company": "NVIDIA",
+      "source": "NVIDIA News",
+      "category": "Enterprise AI",
+      "publishedAt": "Mon, 07 Dec 2026 23:05:46 GMT",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as sa",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
+    },
+    {
+      "headline": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "company": "NVIDIA",
+      "source": "NVIDIA News",
+      "category": "Enterprise AI",
+      "publishedAt": "Mon, 07 Dec 2026 22:09:17 GMT",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, w",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
+    },
+    {
+      "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "category": "Research",
+      "publishedAt": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\"&gt;Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
+    },
+    {
       "headline": "Harness Adapters for All, Now!",
       "company": "Hugging Face",
       "source": "Hugging Face Blog",
@@ -44,7 +164,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -56,7 +176,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "Expanding AI access for California’s public servants",
@@ -68,7 +188,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "Ash: a leading Physical AI model built for the edge",
@@ -80,7 +200,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "Sierra completes 3 months of work in 2 days with Codex",
@@ -92,7 +212,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -104,7 +224,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/qwen4",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -116,7 +236,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
     },
     {
       "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
@@ -128,7 +248,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
     },
     {
       "headline": "Introducing mid-conversation instructions in the Gemini API",
@@ -140,7 +260,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "fetchedAt": "2026-12-07T18:23:51.132Z"
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
     },
     {
       "headline": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
@@ -152,7 +272,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
     },
     {
       "headline": "The latest AI news we announced in November 2026",
@@ -164,7 +284,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "fetchedAt": "2026-12-07T18:23:51.132Z"
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
     },
     {
       "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -176,7 +296,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
     },
     {
       "headline": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -188,7 +308,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/allenai/molmo3",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -200,7 +320,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/business/customer-stories/intuit",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "3 Gemini holiday trends — and prompts to try",
@@ -212,7 +332,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "fetchedAt": "2026-12-07T18:23:51.132Z"
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
     },
     {
       "headline": "How we measure alignment",
@@ -224,7 +344,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/index/how-we-measure-alignment",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "Pillsbury is rethinking access to its collective legal knowledge",
@@ -236,7 +356,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/business/customer-stories/pillsbury",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -248,7 +368,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
@@ -260,7 +380,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.873Z"
     },
     {
       "headline": "The demand for frontier intelligence",
@@ -272,31 +392,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
-    },
-    {
-      "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "fetchedAt": "2026-12-07T18:23:50.873Z"
-    },
-    {
-      "headline": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-      "company": "NVIDIA",
-      "source": "NVIDIA News",
-      "category": "Enterprise AI",
-      "publishedAt": "Wed, 02 Dec 2026 19:50:00 GMT",
-      "summary": "Safety and capability aren’t a trade-off.  NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining “Advancing Safety and Security in the Age of Agents,” a panel discussion featuring leaders from NVIDIA, Hugging Face, CrowdStrike, Palantir and the U.S. Department of War. Huang walke",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.676Z"
     },
     {
       "headline": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
@@ -308,19 +404,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
-    },
-    {
-      "headline": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "company": "NVIDIA",
-      "source": "NVIDIA News",
-      "category": "Enterprise AI",
-      "publishedAt": "Wed, 02 Dec 2026 01:19:00 GMT",
-      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Ro",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -332,19 +416,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/voice-code-bench",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
-    },
-    {
-      "headline": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "company": "NVIDIA",
-      "source": "NVIDIA News",
-      "category": "Enterprise AI",
-      "publishedAt": "Tue, 01 Dec 2026 23:13:57 GMT",
-      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and ",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "fetchedAt": "2026-12-07T18:23:50.917Z"
+      "fetchedAt": "2026-12-08T17:37:39.755Z"
     },
     {
       "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -356,7 +428,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
     },
     {
       "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
@@ -368,19 +440,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
-    },
-    {
-      "headline": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "company": "Hugging Face",
-      "source": "Hugging Face Blog",
-      "category": "Research",
-      "publishedAt": "Tue, 01 Dec 2026 15:50:26 GMT",
-      "summary": "See the original article for details.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "fetchedAt": "2026-12-07T18:23:50.949Z"
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
     },
     {
       "headline": "How agents are reshaping software engineering",
@@ -392,7 +452,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "fetchedAt": "2026-12-07T18:23:51.132Z"
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
     },
     {
       "headline": "We're rolling out a new model training control for Search Services History.",
@@ -404,19 +464,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "fetchedAt": "2026-12-07T18:23:51.132Z"
-    },
-    {
-      "headline": "How Gemini is changing the game for Golden State's organization and fans.",
-      "company": "Google",
-      "source": "Google AI Blog",
-      "category": "Research",
-      "publishedAt": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\"&gt;Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "fetchedAt": "2026-12-07T18:23:51.133Z"
+      "fetchedAt": "2026-12-08T17:37:39.900Z"
     },
     {
       "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
@@ -428,19 +476,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
-    },
-    {
-      "headline": "A more tailored Google Search that’s uniquely yours",
-      "company": "Google",
-      "source": "Google AI Blog",
-      "category": "Research",
-      "publishedAt": "Mon, 23 Nov 2026 17:00:00 +0000",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp\"&gt;Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "fetchedAt": "2026-12-07T18:23:51.133Z"
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
     },
     {
       "headline": "Finding faster quantum algorithms with agents and formal verification",
@@ -452,19 +488,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
-    },
-    {
-      "headline": "Introducing Tool Retrieval in the Gemini API",
-      "company": "Google",
-      "source": "Google AI Blog",
-      "category": "Research",
-      "publishedAt": "Thu, 19 Nov 2026 18:00:00 +0000",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp\"&gt;Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "fetchedAt": "2026-12-07T18:23:51.133Z"
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
     },
     {
       "headline": "Introducing Gemini 4 Neon",
@@ -476,7 +500,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
     },
     {
       "headline": "Introducing Gemini 4 Live &amp; Gemini 4 Live Translate",
@@ -488,31 +512,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
-    },
-    {
-      "headline": "Genie 4 is now available",
-      "company": "DeepMind",
-      "source": "Google DeepMind Blog",
-      "category": "Research",
-      "publishedAt": "Wed, 18 Nov 2026 18:13:42 +0000",
-      "summary": "See the original article for details.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "fetchedAt": "2026-12-07T18:23:51.027Z"
-    },
-    {
-      "headline": "Ignite 2026: Building the frontier ecosystem",
-      "company": "Microsoft",
-      "source": "Microsoft Blog",
-      "category": "Enterprise AI",
-      "publishedAt": "Tue, 17 Nov 2026 18:36:03 +0000",
-      "summary": "<p>Satya Nadella, Microsoft Chairman and CEO, delivered the opening keynote at Ignite in San Francisco this morning. Here is an edited version of his remarks. This week is about two things: First is how we capitalize on new capabilities that are growing exponentially. And second is how do we build the capability to dea",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
-      "fetchedAt": "2026-12-07T18:23:50.862Z"
+      "fetchedAt": "2026-12-08T17:37:40.104Z"
     }
   ]
 }
