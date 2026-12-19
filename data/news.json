@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-18T11:57:12.096Z",
+  "lastFetched": "2026-12-19T11:27:52.779Z",
   "status": "ok",
   "sources": [
     {
@@ -35,6 +35,54 @@
   ],
   "items": [
     {
+      "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "company": "Google",
+      "source": "Google AI Blog",
+      "category": "Research",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\"&gt;Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
+    },
+    {
+      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
+      "headline": "How we built Intelligent UI in ChatGPT",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
+      "headline": "Introducing GPT-Live-1.2 with full-duplex video",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
       "headline": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "company": "Hugging Face",
       "source": "Hugging Face Blog",
@@ -44,7 +92,67 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.678Z"
+    },
+    {
+      "headline": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
+      "headline": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
+      "headline": "Market beyond your means",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
+      "headline": "From better models to faster inference with Etched",
+      "company": "OpenAI",
+      "source": "OpenAI News",
+      "category": "AI models",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
+    },
+    {
+      "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "company": "Hugging Face",
+      "source": "Hugging Face Blog",
+      "category": "Research",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary": "See the original article for details.",
+      "whyItMatters": "Industry development — review the source for implications for your role.",
+      "careerImplications": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -56,7 +164,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
@@ -68,7 +176,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "Global post-election report",
@@ -80,7 +188,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://openai.com/index/global-post-election-report",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
+      "fetchedAt": "2026-12-19T11:27:52.625Z"
     },
     {
       "headline": "Introducing EmbeddingGemma for Biomedicine",
@@ -92,7 +200,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
@@ -104,7 +212,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "What artists taught us about creative tools in 2026",
@@ -116,19 +224,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
-    },
-    {
-      "headline": "PerfectTed is making AI everyone’s advantage",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -140,7 +236,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "SmolSwarm: learning to collaborate through self-distillation",
@@ -152,7 +248,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/smolswarm",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -164,7 +260,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "Advancing frontier cyber defense with Gemini Titanium",
@@ -176,7 +272,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "Advancing frontier cyber defense with Gemini Titanium",
@@ -188,7 +284,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "Hugging Face Memo Series",
@@ -200,31 +296,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
-    },
-    {
-      "headline": "How Deutsche Telekom turns conversation into connection",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
-    },
-    {
-      "headline": "How Brex is testing Daybreak to speed up security reviews",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
@@ -236,7 +308,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.679Z"
     },
     {
       "headline": "Lyria 4: Evolving music generation into co-production",
@@ -248,31 +320,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
-    },
-    {
-      "headline": "The judgement bubble",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
-    },
-    {
-      "headline": "Dynamic Weird Machine Programming",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
-      "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "A more helpful creative agent in Google Flow",
@@ -284,7 +332,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "How Gemini 4 is helping scientists accelerate their research",
@@ -296,7 +344,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "How Gemini 4 is helping scientists accelerate their research",
@@ -308,19 +356,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
-    },
-    {
-      "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "company": "Hugging Face",
-      "source": "Hugging Face Blog",
-      "category": "Research",
-      "publishedAt": "Tue, 15 Dec 2026 15:47:52 GMT",
-      "summary": "See the original article for details.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "fetchedAt": "2026-12-18T11:57:12.029Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "How scientists really use AI, according to new data",
@@ -332,19 +368,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
-    },
-    {
-      "headline": "3 things we learned from 60 million AI interactions",
-      "company": "Google",
-      "source": "Google AI Blog",
-      "category": "Research",
-      "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\"&gt;AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "fetchedAt": "2026-12-18T11:57:12.075Z"
+      "fetchedAt": "2026-12-19T11:27:52.734Z"
     },
     {
       "headline": "Gemini Decision 2: A frontier decision model",
@@ -356,31 +380,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
-    },
-    {
-      "headline": "How Meesho lets AI clear low-risk pull requests",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
-    },
-    {
-      "headline": "AI use is accelerating. So is the gap between companies.",
-      "company": "OpenAI",
-      "source": "OpenAI News",
-      "category": "AI models",
-      "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
-      "whyItMatters": "Industry development — review the source for implications for your role.",
-      "careerImplications": "",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "fetchedAt": "2026-12-18T11:57:11.960Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -392,7 +392,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     },
     {
       "headline": "Easing power grid congestion",
@@ -404,7 +404,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "Accurate, robust transcription for real-world audio",
@@ -416,7 +416,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -428,7 +428,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "fetchedAt": "2026-12-18T11:57:12.096Z"
+      "fetchedAt": "2026-12-19T11:27:52.779Z"
     },
     {
       "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -440,7 +440,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     },
     {
       "headline": "AI safety can&#8217;t wait&#8212;We need bold action now to protect the public",
@@ -452,7 +452,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "fetchedAt": "2026-12-18T11:57:11.941Z"
+      "fetchedAt": "2026-12-19T11:27:52.579Z"
     },
     {
       "headline": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
@@ -464,7 +464,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     },
     {
       "headline": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
@@ -476,7 +476,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     },
     {
       "headline": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -488,7 +488,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     },
     {
       "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
@@ -500,7 +500,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     },
     {
       "headline": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
@@ -512,7 +512,7 @@
       "whyItMatters": "Industry development — review the source for implications for your role.",
       "careerImplications": "",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "fetchedAt": "2026-12-18T11:57:12.046Z"
+      "fetchedAt": "2026-12-19T11:27:52.659Z"
     }
   ]
 }
